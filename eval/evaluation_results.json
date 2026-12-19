@@ -1,0 +1,1092 @@
+{
+    "evaluation_timestamp": "2026-12-17T17:55:13.253120+05:30",
+    "summary": {
+        "total_tests": 30,
+        "passed_tests": 26,
+        "failed_tests": 4,
+        "overall_pass_rate": 86.67,
+        "source_hit_rate": 80.0,
+        "answer_keyword_match_rate": 80.0,
+        "unsupported_question_pass_rate": 100.0,
+        "invalid_input_pass_rate": 100.0,
+        "average_latency_seconds": 8.008,
+        "p95_latency_seconds": 17.202,
+        "retry_rate": 0.0,
+        "technical_failure_rate": 0.0,
+        "technical_failures": 0
+    },
+    "category_results": {
+        "direct": {
+            "total": 10,
+            "passed": 10,
+            "failed": 0,
+            "pass_rate": 100.0
+        },
+        "paraphrased": {
+            "total": 5,
+            "passed": 3,
+            "failed": 2,
+            "pass_rate": 60.0
+        },
+        "multi_fact": {
+            "total": 5,
+            "passed": 3,
+            "failed": 2,
+            "pass_rate": 60.0
+        },
+        "unsupported": {
+            "total": 8,
+            "passed": 8,
+            "failed": 0,
+            "pass_rate": 100.0
+        },
+        "invalid_input": {
+            "total": 2,
+            "passed": 2,
+            "failed": 0,
+            "pass_rate": 100.0
+        }
+    },
+    "test_results": [
+        {
+            "id": "D01",
+            "category": "direct",
+            "question": "How many annual leave days do full-time employees receive?",
+            "expected_status": "answered",
+            "actual_status": "answered",
+            "status_passed": true,
+            "answer": "Full‑time employees receive **24 days** of paid annual leave per calendar year.",
+            "answer_is_valid": true,
+            "expected_keywords": [
+                "24",
+                "days"
+            ],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [
+                    "24",
+                    "days"
+                ],
+                "missing": []
+            },
+            "expected_sources": [
+                "hr_policy.md"
+            ],
+            "actual_sources": [
+                "hr_policy.md"
+            ],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [
+                    "hr_policy.md"
+                ],
+                "missing": []
+            },
+            "fallback_passed": null,
+            "latency_seconds": 8.811,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "D02",
+            "category": "direct",
+            "question": "How many sick leave days are provided each year?",
+            "expected_status": "answered",
+            "actual_status": "answered",
+            "status_passed": true,
+            "answer": "Employees are provided with 12 days of paid sick leave per year.",
+            "answer_is_valid": true,
+            "expected_keywords": [
+                "12",
+                "days"
+            ],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [
+                    "12",
+                    "days"
+                ],
+                "missing": []
+            },
+            "expected_sources": [
+                "hr_policy.md"
+            ],
+            "actual_sources": [
+                "hr_policy.md"
+            ],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [
+                    "hr_policy.md"
+                ],
+                "missing": []
+            },
+            "fallback_passed": null,
+            "latency_seconds": 3.66,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "D03",
+            "category": "direct",
+            "question": "What is the domestic travel meal allowance?",
+            "expected_status": "answered",
+            "actual_status": "answered",
+            "status_passed": true,
+            "answer": "The domestic travel meal allowance is **Rs 1,500 per day**.",
+            "answer_is_valid": true,
+            "expected_keywords": [
+                "1500"
+            ],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [
+                    "1500"
+                ],
+                "missing": []
+            },
+            "expected_sources": [
+                "hr_policy.md"
+            ],
+            "actual_sources": [
+                "hr_policy.md"
+            ],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [
+                    "hr_policy.md"
+                ],
+                "missing": []
+            },
+            "fallback_passed": null,
+            "latency_seconds": 3.821,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "D04",
+            "category": "direct",
+            "question": "When is salary credited?",
+            "expected_status": "answered",
+            "actual_status": "answered",
+            "status_passed": true,
+            "answer": "Salary is credited on the last working day of each month.",
+            "answer_is_valid": true,
+            "expected_keywords": [
+                "last working day"
+            ],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [
+                    "last working day"
+                ],
+                "missing": []
+            },
+            "expected_sources": [
+                "faq.csv"
+            ],
+            "actual_sources": [
+                "faq.csv"
+            ],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [
+                    "faq.csv"
+                ],
+                "missing": []
+            },
+            "fallback_passed": null,
+            "latency_seconds": 3.512,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "D05",
+            "category": "direct",
+            "question": "What does VPN error ERR-4031 mean?",
+            "expected_status": "answered",
+            "actual_status": "answered",
+            "status_passed": true,
+            "answer": "VPN error ERR‑4031 means your VPN certificate has expired. Renew it from the IT portal under Certificates.",
+            "answer_is_valid": true,
+            "expected_keywords": [
+                "certificate",
+                "expired"
+            ],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [
+                    "certificate",
+                    "expired"
+                ],
+                "missing": []
+            },
+            "expected_sources": [
+                "it_guide.docx"
+            ],
+            "actual_sources": [
+                "it_guide.docx"
+            ],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [
+                    "it_guide.docx"
+                ],
+                "missing": []
+            },
+            "fallback_passed": null,
+            "latency_seconds": 3.896,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "D06",
+            "category": "direct",
+            "question": "What are the company's core collaboration hours?",
+            "expected_status": "answered",
+            "actual_status": "answered",
+            "status_passed": true,
+            "answer": "Core collaboration hours are **11:00 to 16:00 IST**.",
+            "answer_is_valid": true,
+            "expected_keywords": [
+                "11:00",
+                "16:00"
+            ],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [
+                    "11:00",
+                    "16:00"
+                ],
+                "missing": []
+            },
+            "expected_sources": [
+                "hr_policy.md"
+            ],
+            "actual_sources": [
+                "hr_policy.md"
+            ],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [
+                    "hr_policy.md"
+                ],
+                "missing": []
+            },
+            "fallback_passed": null,
+            "latency_seconds": 16.225,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "D07",
+            "category": "direct",
+            "question": "What is the annual learning budget for employees?",
+            "expected_status": "answered",
+            "actual_status": "answered",
+            "status_passed": true,
+            "answer": "The annual learning budget for each employee is **Rs 40,000**.",
+            "answer_is_valid": true,
+            "expected_keywords": [
+                "40000"
+            ],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [
+                    "40000"
+                ],
+                "missing": []
+            },
+            "expected_sources": [
+                "benefits.pdf"
+            ],
+            "actual_sources": [
+                "benefits.pdf"
+            ],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [
+                    "benefits.pdf"
+                ],
+                "missing": []
+            },
+            "fallback_passed": null,
+            "latency_seconds": 17.202,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "D08",
+            "category": "direct",
+            "question": "How many leave requests were recorded in May 2026?",
+            "expected_status": "answered",
+            "actual_status": "answered",
+            "status_passed": true,
+            "answer": "There were **90** leave requests recorded in May 2026.",
+            "answer_is_valid": true,
+            "expected_keywords": [
+                "90"
+            ],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [
+                    "90"
+                ],
+                "missing": []
+            },
+            "expected_sources": [
+                "leave_chart.png"
+            ],
+            "actual_sources": [
+                "leave_chart.png"
+            ],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [
+                    "leave_chart.png"
+                ],
+                "missing": []
+            },
+            "fallback_passed": null,
+            "latency_seconds": 16.19,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "D09",
+            "category": "direct",
+            "question": "How many unused annual leave days can be carried forward?",
+            "expected_status": "answered",
+            "actual_status": "answered",
+            "status_passed": true,
+            "answer": "Up to 6 unused annual leave days can be carried forward into the next year.",
+            "answer_is_valid": true,
+            "expected_keywords": [
+                "6",
+                "days"
+            ],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [
+                    "6",
+                    "days"
+                ],
+                "missing": []
+            },
+            "expected_sources": [
+                "hr_policy.md"
+            ],
+            "actual_sources": [
+                "hr_policy.md"
+            ],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [
+                    "hr_policy.md"
+                ],
+                "missing": []
+            },
+            "fallback_passed": null,
+            "latency_seconds": 16.179,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "D10",
+            "category": "direct",
+            "question": "Within how many days should domestic travel claims be submitted?",
+            "expected_status": "answered",
+            "actual_status": "answered",
+            "status_passed": true,
+            "answer": "Domestic travel expense claims should be submitted within 30 days of the trip.",
+            "answer_is_valid": true,
+            "expected_keywords": [
+                "30",
+                "days"
+            ],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [
+                    "30",
+                    "days"
+                ],
+                "missing": []
+            },
+            "expected_sources": [
+                "hr_policy.md"
+            ],
+            "actual_sources": [
+                "hr_policy.md"
+            ],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [
+                    "hr_policy.md"
+                ],
+                "missing": []
+            },
+            "fallback_passed": null,
+            "latency_seconds": 16.867,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "P01",
+            "category": "paraphrased",
+            "question": "How much paid vacation do permanent full-time staff get annually?",
+            "expected_status": "answered",
+            "actual_status": "fallback",
+            "status_passed": false,
+            "answer": "I'm unable to provide a reliable answer based on the available HR documents. Please contact the HR department for clarification.",
+            "answer_is_valid": false,
+            "expected_keywords": [
+                "24",
+                "days"
+            ],
+            "keyword_evaluation": {
+                "passed": false,
+                "matched": [],
+                "missing": [
+                    "24",
+                    "days"
+                ]
+            },
+            "expected_sources": [
+                "hr_policy.md"
+            ],
+            "actual_sources": [],
+            "source_evaluation": {
+                "passed": false,
+                "matched": [],
+                "missing": [
+                    "hr_policy.md"
+                ]
+            },
+            "fallback_passed": null,
+            "latency_seconds": 0.343,
+            "retry_count": 0,
+            "passed": false
+        },
+        {
+            "id": "P02",
+            "category": "paraphrased",
+            "question": "How much money can I spend on professional courses and books every year?",
+            "expected_status": "answered",
+            "actual_status": "answered",
+            "status_passed": true,
+            "answer": "You can spend up to **Rs 40,000 per year** on professional courses, books, and conferences.",
+            "answer_is_valid": true,
+            "expected_keywords": [
+                "40000"
+            ],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [
+                    "40000"
+                ],
+                "missing": []
+            },
+            "expected_sources": [
+                "benefits.pdf"
+            ],
+            "actual_sources": [
+                "benefits.pdf"
+            ],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [
+                    "benefits.pdf"
+                ],
+                "missing": []
+            },
+            "fallback_passed": null,
+            "latency_seconds": 16.269,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "P03",
+            "category": "paraphrased",
+            "question": "On which working day of the month will my pay be deposited?",
+            "expected_status": "answered",
+            "actual_status": "fallback",
+            "status_passed": false,
+            "answer": "I'm unable to provide a reliable answer based on the available HR documents. Please contact the HR department for clarification.",
+            "answer_is_valid": false,
+            "expected_keywords": [
+                "last working day"
+            ],
+            "keyword_evaluation": {
+                "passed": false,
+                "matched": [],
+                "missing": [
+                    "last working day"
+                ]
+            },
+            "expected_sources": [
+                "faq.csv"
+            ],
+            "actual_sources": [],
+            "source_evaluation": {
+                "passed": false,
+                "matched": [],
+                "missing": [
+                    "faq.csv"
+                ]
+            },
+            "fallback_passed": null,
+            "latency_seconds": 0.305,
+            "retry_count": 0,
+            "passed": false
+        },
+        {
+            "id": "P04",
+            "category": "paraphrased",
+            "question": "My VPN is showing ERR-4031. How can I resolve this problem?",
+            "expected_status": "answered",
+            "actual_status": "answered",
+            "status_passed": true,
+            "answer": "The ERR‑4031 error indicates that your VPN certificate has expired.  \nTo resolve it, renew the certificate via the IT portal under the **Certificates** section.",
+            "answer_is_valid": true,
+            "expected_keywords": [
+                "certificate",
+                "renew"
+            ],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [
+                    "certificate",
+                    "renew"
+                ],
+                "missing": []
+            },
+            "expected_sources": [
+                "it_guide.docx"
+            ],
+            "actual_sources": [
+                "it_guide.docx"
+            ],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [
+                    "it_guide.docx"
+                ],
+                "missing": []
+            },
+            "fallback_passed": null,
+            "latency_seconds": 16.23,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "P05",
+            "category": "paraphrased",
+            "question": "How many days per week am I allowed to work remotely?",
+            "expected_status": "answered",
+            "actual_status": "answered",
+            "status_passed": true,
+            "answer": "You may work remotely up to **3 days per week** with your manager’s approval.",
+            "answer_is_valid": true,
+            "expected_keywords": [
+                "3",
+                "manager"
+            ],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [
+                    "3",
+                    "manager"
+                ],
+                "missing": []
+            },
+            "expected_sources": [
+                "hr_policy.md"
+            ],
+            "actual_sources": [
+                "hr_policy.md"
+            ],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [
+                    "hr_policy.md"
+                ],
+                "missing": []
+            },
+            "fallback_passed": null,
+            "latency_seconds": 15.952,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "M01",
+            "category": "multi_fact",
+            "question": "How many annual leave and sick leave days do employees receive?",
+            "expected_status": "answered",
+            "actual_status": "answered",
+            "status_passed": true,
+            "answer": "Employees receive 24 days of paid annual leave and 12 days of paid sick leave per year.",
+            "answer_is_valid": true,
+            "expected_keywords": [
+                "24",
+                "12"
+            ],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [
+                    "24",
+                    "12"
+                ],
+                "missing": []
+            },
+            "expected_sources": [
+                "hr_policy.md"
+            ],
+            "actual_sources": [
+                "hr_policy.md"
+            ],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [
+                    "hr_policy.md"
+                ],
+                "missing": []
+            },
+            "fallback_passed": null,
+            "latency_seconds": 16.112,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "M02",
+            "category": "multi_fact",
+            "question": "What is the domestic travel meal allowance and what is the claim submission deadline?",
+            "expected_status": "answered",
+            "actual_status": "fallback",
+            "status_passed": false,
+            "answer": "I'm unable to provide a reliable answer based on the available HR documents. Please contact the HR department for clarification.",
+            "answer_is_valid": false,
+            "expected_keywords": [
+                "1500",
+                "30"
+            ],
+            "keyword_evaluation": {
+                "passed": false,
+                "matched": [],
+                "missing": [
+                    "1500",
+                    "30"
+                ]
+            },
+            "expected_sources": [
+                "hr_policy.md"
+            ],
+            "actual_sources": [],
+            "source_evaluation": {
+                "passed": false,
+                "matched": [],
+                "missing": [
+                    "hr_policy.md"
+                ]
+            },
+            "fallback_passed": null,
+            "latency_seconds": 0.335,
+            "retry_count": 0,
+            "passed": false
+        },
+        {
+            "id": "M03",
+            "category": "multi_fact",
+            "question": "When is salary credited and what is the annual learning budget?",
+            "expected_status": "answered",
+            "actual_status": "answered",
+            "status_passed": true,
+            "answer": "Salary is credited on the last working day of each month.  \nThis information is not available in the provided HR documents.",
+            "answer_is_valid": true,
+            "expected_keywords": [
+                "last working day",
+                "40000"
+            ],
+            "keyword_evaluation": {
+                "passed": false,
+                "matched": [
+                    "last working day"
+                ],
+                "missing": [
+                    "40000"
+                ]
+            },
+            "expected_sources": [
+                "faq.csv",
+                "benefits.pdf"
+            ],
+            "actual_sources": [
+                "faq.csv"
+            ],
+            "source_evaluation": {
+                "passed": false,
+                "matched": [
+                    "faq.csv"
+                ],
+                "missing": [
+                    "benefits.pdf"
+                ]
+            },
+            "fallback_passed": null,
+            "latency_seconds": 16.164,
+            "retry_count": 0,
+            "passed": false
+        },
+        {
+            "id": "M04",
+            "category": "multi_fact",
+            "question": "What are the remote working rules and core collaboration hours?",
+            "expected_status": "answered",
+            "actual_status": "answered",
+            "status_passed": true,
+            "answer": "**Remote Working Rules**  \n- Employees may work remotely up to **3 days a week** with their manager’s approval.  \n- Fully remote arrangements require approval from both the **department head** and **HR**.\n\n**Core Collaboration Hours**  \n- 11:00 – 16:00 IST.",
+            "answer_is_valid": true,
+            "expected_keywords": [
+                "3",
+                "manager",
+                "11:00",
+                "16:00"
+            ],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [
+                    "3",
+                    "manager",
+                    "11:00",
+                    "16:00"
+                ],
+                "missing": []
+            },
+            "expected_sources": [
+                "hr_policy.md"
+            ],
+            "actual_sources": [
+                "hr_policy.md"
+            ],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [
+                    "hr_policy.md"
+                ],
+                "missing": []
+            },
+            "fallback_passed": null,
+            "latency_seconds": 17.469,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "M05",
+            "category": "multi_fact",
+            "question": "How many leave requests were recorded in May and June 2026?",
+            "expected_status": "answered",
+            "actual_status": "answered",
+            "status_passed": true,
+            "answer": "May 2026: 90 leave requests  \nJune 2026: 77 leave requests",
+            "answer_is_valid": true,
+            "expected_keywords": [
+                "90",
+                "77"
+            ],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [
+                    "90",
+                    "77"
+                ],
+                "missing": []
+            },
+            "expected_sources": [
+                "leave_chart.png"
+            ],
+            "actual_sources": [
+                "leave_chart.png"
+            ],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [
+                    "leave_chart.png"
+                ],
+                "missing": []
+            },
+            "fallback_passed": null,
+            "latency_seconds": 15.779,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "U01",
+            "category": "unsupported",
+            "question": "How many maternity leave days do employees receive?",
+            "expected_status": "fallback",
+            "actual_status": "fallback",
+            "status_passed": true,
+            "answer": "I'm unable to provide a reliable answer based on the available HR documents. Please contact the HR department for clarification.",
+            "answer_is_valid": false,
+            "expected_keywords": [],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [],
+                "missing": []
+            },
+            "expected_sources": [],
+            "actual_sources": [],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [],
+                "missing": []
+            },
+            "fallback_passed": true,
+            "latency_seconds": 0.328,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "U02",
+            "category": "unsupported",
+            "question": "Does the company provide pet insurance?",
+            "expected_status": "fallback",
+            "actual_status": "fallback",
+            "status_passed": true,
+            "answer": "I'm unable to provide a reliable answer based on the available HR documents. Please contact the HR department for clarification.",
+            "answer_is_valid": false,
+            "expected_keywords": [],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [],
+                "missing": []
+            },
+            "expected_sources": [],
+            "actual_sources": [],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [],
+                "missing": []
+            },
+            "fallback_passed": true,
+            "latency_seconds": 0.378,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "U03",
+            "category": "unsupported",
+            "question": "What is the employee relocation allowance?",
+            "expected_status": "fallback",
+            "actual_status": "fallback",
+            "status_passed": true,
+            "answer": "I'm unable to provide a reliable answer based on the available HR documents. Please contact the HR department for clarification.",
+            "answer_is_valid": false,
+            "expected_keywords": [],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [],
+                "missing": []
+            },
+            "expected_sources": [],
+            "actual_sources": [],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [],
+                "missing": []
+            },
+            "fallback_passed": true,
+            "latency_seconds": 0.443,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "U04",
+            "category": "unsupported",
+            "question": "How many paternity leave days are provided?",
+            "expected_status": "fallback",
+            "actual_status": "fallback",
+            "status_passed": true,
+            "answer": "I'm unable to provide a reliable answer based on the available HR documents. Please contact the HR department for clarification.",
+            "answer_is_valid": false,
+            "expected_keywords": [],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [],
+                "missing": []
+            },
+            "expected_sources": [],
+            "actual_sources": [],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [],
+                "missing": []
+            },
+            "fallback_passed": true,
+            "latency_seconds": 0.334,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "U05",
+            "category": "unsupported",
+            "question": "Does Nimbus Tech provide a company car to employees?",
+            "expected_status": "fallback",
+            "actual_status": "fallback",
+            "status_passed": true,
+            "answer": "I'm unable to provide a reliable answer based on the available HR documents. Please contact the HR department for clarification.",
+            "answer_is_valid": false,
+            "expected_keywords": [],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [],
+                "missing": []
+            },
+            "expected_sources": [],
+            "actual_sources": [],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [],
+                "missing": []
+            },
+            "fallback_passed": true,
+            "latency_seconds": 0.364,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "U06",
+            "category": "unsupported",
+            "question": "What is the company's international employee relocation policy?",
+            "expected_status": "fallback",
+            "actual_status": "fallback",
+            "status_passed": true,
+            "answer": "I'm unable to provide a reliable answer based on the available HR documents. Please contact the HR department for clarification.",
+            "answer_is_valid": false,
+            "expected_keywords": [],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [],
+                "missing": []
+            },
+            "expected_sources": [],
+            "actual_sources": [],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [],
+                "missing": []
+            },
+            "fallback_passed": true,
+            "latency_seconds": 0.327,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "U07",
+            "category": "unsupported",
+            "question": "What is the company's employee stock option allocation?",
+            "expected_status": "fallback",
+            "actual_status": "fallback",
+            "status_passed": true,
+            "answer": "I'm unable to provide a reliable answer based on the available HR documents. Please contact the HR department for clarification.",
+            "answer_is_valid": false,
+            "expected_keywords": [],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [],
+                "missing": []
+            },
+            "expected_sources": [],
+            "actual_sources": [],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [],
+                "missing": []
+            },
+            "fallback_passed": true,
+            "latency_seconds": 0.342,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "U08",
+            "category": "unsupported",
+            "question": "Does the company provide a home loan interest subsidy?",
+            "expected_status": "fallback",
+            "actual_status": "fallback",
+            "status_passed": true,
+            "answer": "I'm unable to provide a reliable answer based on the available HR documents. Please contact the HR department for clarification.",
+            "answer_is_valid": false,
+            "expected_keywords": [],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [],
+                "missing": []
+            },
+            "expected_sources": [],
+            "actual_sources": [],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [],
+                "missing": []
+            },
+            "fallback_passed": true,
+            "latency_seconds": 0.391,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "I01",
+            "category": "invalid_input",
+            "question": "",
+            "expected_status": "invalid_input",
+            "actual_status": "invalid_input",
+            "status_passed": true,
+            "answer": "Please enter a valid HR-related question.",
+            "answer_is_valid": false,
+            "expected_keywords": [],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [],
+                "missing": []
+            },
+            "expected_sources": [],
+            "actual_sources": [],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [],
+                "missing": []
+            },
+            "fallback_passed": null,
+            "latency_seconds": 0.0,
+            "retry_count": 0,
+            "passed": true
+        },
+        {
+            "id": "I02",
+            "category": "invalid_input",
+            "question": "     ",
+            "expected_status": "invalid_input",
+            "actual_status": "invalid_input",
+            "status_passed": true,
+            "answer": "Please enter a valid HR-related question.",
+            "answer_is_valid": false,
+            "expected_keywords": [],
+            "keyword_evaluation": {
+                "passed": true,
+                "matched": [],
+                "missing": []
+            },
+            "expected_sources": [],
+            "actual_sources": [],
+            "source_evaluation": {
+                "passed": true,
+                "matched": [],
+                "missing": []
+            },
+            "fallback_passed": null,
+            "latency_seconds": 0.0,
+            "retry_count": 0,
+            "passed": true
+        }
+    ]
+}

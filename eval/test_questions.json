@@ -1,0 +1,243 @@
+
+[
+  {
+    "id": "D01",
+    "category": "direct",
+    "question": "How many annual leave days do full-time employees receive?",
+    "expected_status": "answered",
+    "expected_keywords": ["24", "days"],
+    "expected_sources": ["hr_policy.md"]
+  },
+  {
+    "id": "D02",
+    "category": "direct",
+    "question": "How many sick leave days are provided each year?",
+    "expected_status": "answered",
+    "expected_keywords": ["12", "days"],
+    "expected_sources": ["hr_policy.md"]
+  },
+  {
+    "id": "D03",
+    "category": "direct",
+    "question": "What is the domestic travel meal allowance?",
+    "expected_status": "answered",
+    "expected_keywords": ["1500"],
+    "expected_sources": ["hr_policy.md"]
+  },
+  {
+    "id": "D04",
+    "category": "direct",
+    "question": "When is salary credited?",
+    "expected_status": "answered",
+    "expected_keywords": ["last working day"],
+    "expected_sources": ["faq.csv"]
+  },
+  {
+    "id": "D05",
+    "category": "direct",
+    "question": "What does VPN error ERR-4031 mean?",
+    "expected_status": "answered",
+    "expected_keywords": ["certificate", "expired"],
+    "expected_sources": ["it_guide.docx"]
+  },
+  {
+    "id": "D06",
+    "category": "direct",
+    "question": "What are the company's core collaboration hours?",
+    "expected_status": "answered",
+    "expected_keywords": ["11:00", "16:00"],
+    "expected_sources": ["hr_policy.md"]
+  },
+  {
+    "id": "D07",
+    "category": "direct",
+    "question": "What is the annual learning budget for employees?",
+    "expected_status": "answered",
+    "expected_keywords": ["40000"],
+    "expected_sources": ["benefits.pdf"]
+  },
+  {
+    "id": "D08",
+    "category": "direct",
+    "question": "How many leave requests were recorded in May 2026?",
+    "expected_status": "answered",
+    "expected_keywords": ["90"],
+    "expected_sources": ["leave_chart.png"]
+  },
+  {
+    "id": "D09",
+    "category": "direct",
+    "question": "How many unused annual leave days can be carried forward?",
+    "expected_status": "answered",
+    "expected_keywords": ["6", "days"],
+    "expected_sources": ["hr_policy.md"]
+  },
+  {
+    "id": "D10",
+    "category": "direct",
+    "question": "Within how many days should domestic travel claims be submitted?",
+    "expected_status": "answered",
+    "expected_keywords": ["30", "days"],
+    "expected_sources": ["hr_policy.md"]
+  },
+  {
+    "id": "P01",
+    "category": "paraphrased",
+    "question": "How much paid vacation do permanent full-time staff get annually?",
+    "expected_status": "answered",
+    "expected_keywords": ["24", "days"],
+    "expected_sources": ["hr_policy.md"]
+  },
+  {
+    "id": "P02",
+    "category": "paraphrased",
+    "question": "How much money can I spend on professional courses and books every year?",
+    "expected_status": "answered",
+    "expected_keywords": ["40000"],
+    "expected_sources": ["benefits.pdf"]
+  },
+  {
+    "id": "P03",
+    "category": "paraphrased",
+    "question": "On which working day of the month will my pay be deposited?",
+    "expected_status": "answered",
+    "expected_keywords": ["last working day"],
+    "expected_sources": ["faq.csv"]
+  },
+  {
+    "id": "P04",
+    "category": "paraphrased",
+    "question": "My VPN is showing ERR-4031. How can I resolve this problem?",
+    "expected_status": "answered",
+    "expected_keywords": ["certificate", "renew"],
+    "expected_sources": ["it_guide.docx"]
+  },
+  {
+    "id": "P05",
+    "category": "paraphrased",
+    "question": "How many days per week am I allowed to work remotely?",
+    "expected_status": "answered",
+    "expected_keywords": ["3", "manager"],
+    "expected_sources": ["hr_policy.md"]
+  },
+  {
+    "id": "M01",
+    "category": "multi_fact",
+    "question": "How many annual leave and sick leave days do employees receive?",
+    "expected_status": "answered",
+    "expected_keywords": ["24", "12"],
+    "expected_sources": ["hr_policy.md"]
+  },
+  {
+    "id": "M02",
+    "category": "multi_fact",
+    "question": "What is the domestic travel meal allowance and what is the claim submission deadline?",
+    "expected_status": "answered",
+    "expected_keywords": ["1500", "30"],
+    "expected_sources": ["hr_policy.md"]
+  },
+  {
+    "id": "M03",
+    "category": "multi_fact",
+    "question": "When is salary credited and what is the annual learning budget?",
+    "expected_status": "answered",
+    "expected_keywords": ["last working day", "40000"],
+    "expected_sources": ["faq.csv", "benefits.pdf"]
+  },
+  {
+    "id": "M04",
+    "category": "multi_fact",
+    "question": "What are the remote working rules and core collaboration hours?",
+    "expected_status": "answered",
+    "expected_keywords": ["3", "manager", "11:00", "16:00"],
+    "expected_sources": ["hr_policy.md"]
+  },
+  {
+    "id": "M05",
+    "category": "multi_fact",
+    "question": "How many leave requests were recorded in May and June 2026?",
+    "expected_status": "answered",
+    "expected_keywords": ["90", "77"],
+    "expected_sources": ["leave_chart.png"]
+  },
+  {
+    "id": "U01",
+    "category": "unsupported",
+    "question": "How many maternity leave days do employees receive?",
+    "expected_status": "fallback",
+    "expected_keywords": [],
+    "expected_sources": []
+  },
+  {
+    "id": "U02",
+    "category": "unsupported",
+    "question": "Does the company provide pet insurance?",
+    "expected_status": "fallback",
+    "expected_keywords": [],
+    "expected_sources": []
+  },
+  {
+    "id": "U03",
+    "category": "unsupported",
+    "question": "What is the employee relocation allowance?",
+    "expected_status": "fallback",
+    "expected_keywords": [],
+    "expected_sources": []
+  },
+  {
+    "id": "U04",
+    "category": "unsupported",
+    "question": "How many paternity leave days are provided?",
+    "expected_status": "fallback",
+    "expected_keywords": [],
+    "expected_sources": []
+  },
+  {
+    "id": "U05",
+    "category": "unsupported",
+    "question": "Does Nimbus Tech provide a company car to employees?",
+    "expected_status": "fallback",
+    "expected_keywords": [],
+    "expected_sources": []
+  },
+  {
+    "id": "U06",
+    "category": "unsupported",
+    "question": "What is the company's international employee relocation policy?",
+    "expected_status": "fallback",
+    "expected_keywords": [],
+    "expected_sources": []
+  },
+  {
+    "id": "U07",
+    "category": "unsupported",
+    "question": "What is the company's employee stock option allocation?",
+    "expected_status": "fallback",
+    "expected_keywords": [],
+    "expected_sources": []
+  },
+  {
+    "id": "U08",
+    "category": "unsupported",
+    "question": "Does the company provide a home loan interest subsidy?",
+    "expected_status": "fallback",
+    "expected_keywords": [],
+    "expected_sources": []
+  },
+  {
+    "id": "I01",
+    "category": "invalid_input",
+    "question": "",
+    "expected_status": "invalid_input",
+    "expected_keywords": [],
+    "expected_sources": []
+  },
+  {
+    "id": "I02",
+    "category": "invalid_input",
+    "question": "     ",
+    "expected_status": "invalid_input",
+    "expected_keywords": [],
+    "expected_sources": []
+  }
+]
